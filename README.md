@@ -1,3 +1,5 @@
+> Mirror of the `ml/` folder of the Izde monorepo: https://github.com/diasqazaqbro/izde. Development happens there; this repository only carries the history of that folder.
+
 # Izde ML
 
 Сервис векторов для поиска по смыслу. Python, FastAPI, sentence-transformers. Работает локально на CPU, без GPU и платных API.
